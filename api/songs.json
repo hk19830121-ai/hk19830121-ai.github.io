@@ -1,0 +1,477 @@
+{
+  "generated": "2026-12-09",
+  "note": "Sunoで公開済み(is_public=true をAPIで確認)の曲のみ。非公開・ストック・ゲート曲は含まない。",
+  "count": 47,
+  "songs": [
+    {
+      "title": "最高の悪夢へ",
+      "artist": "ミア／エマ／レイ／ユミ／はるか",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/NYyii0K9cdAKA7d2",
+      "duration": "2:38",
+      "duration_sec": 158,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "あたしが夜",
+      "artist": "YORU",
+      "language": "JP",
+      "suno_url": "https://suno.com/song/a3606423-fc19-44bd-ac92-6e0bbc7d3711",
+      "duration": "3:12",
+      "duration_sec": 192,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "スマイルシグナル",
+      "artist": "ミア",
+      "language": "JP",
+      "suno_url": "https://suno.com/song/5fd86445-6d9b-4514-8968-d92aa4f072bb",
+      "duration": "2:14",
+      "duration_sec": 134,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "藤色レター",
+      "artist": "エマ",
+      "language": "JP",
+      "suno_url": "https://suno.com/song/3495fb4e-fd95-4d73-a8cd-31e9fc6f30db",
+      "duration": "2:58",
+      "duration_sec": 178,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "サングラスの奥",
+      "artist": "クマ",
+      "language": "JP",
+      "suno_url": "https://suno.com/song/bb29c9b0-97f1-45f0-9ec5-1676df690f45",
+      "duration": "3:22",
+      "duration_sec": 202,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "ナイトエージェント",
+      "artist": "AKUMU／YORU／クマ",
+      "language": "JP",
+      "suno_url": "https://suno.com/song/b8d3d768-1e53-4d1b-9e9b-e7b42d6860dc",
+      "duration": "1:33",
+      "duration_sec": 93,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "悪夢サバイバル",
+      "artist": "AKUMU／YORU",
+      "language": "JP",
+      "suno_url": "https://suno.com/song/bae5e749-590a-4d7e-ae5f-02ed069012e8",
+      "duration": "4:04",
+      "duration_sec": 244,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "悪夢RAP",
+      "artist": "AKUMU／YORU",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/15iaYA25bQDrDuJE",
+      "duration": "2:32",
+      "duration_sec": 152,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "ドキドキ注意報",
+      "artist": "ミア／エマ／レイ／ユミ／はるか",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/FMpdSRuKsSEzvQFv",
+      "duration": "2:44",
+      "duration_sec": 164,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "최고의 악몽으로",
+      "artist": "ミア／エマ／レイ／ユミ／はるか",
+      "language": "KR",
+      "suno_url": "https://suno.com/s/cXFzr13ur45fvQ1t",
+      "duration": "2:28",
+      "duration_sec": 148,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "보이지 않는 궤적",
+      "artist": "AKUMU",
+      "language": "KR",
+      "suno_url": "https://suno.com/s/xwDpBT2imnzJdiCA",
+      "duration": "2:48",
+      "duration_sec": 168,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "Jejak yang Terhubung",
+      "artist": "AKUMU",
+      "language": "ID",
+      "suno_url": "https://suno.com/s/DN3uZttU1Fgq9Fiq",
+      "duration": "3:17",
+      "duration_sec": 197,
+      "released": "2026-11-22",
+      "album": "最高の悪夢へ"
+    },
+    {
+      "title": "軌跡",
+      "artist": "AKUMU",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/xO159UDkqZvaRqXf",
+      "duration": "3:10",
+      "duration_sec": 190,
+      "released": "2026-11-22",
+      "album": "軌跡"
+    },
+    {
+      "title": "ネイビーの灯り",
+      "artist": "はるか",
+      "language": "JP",
+      "suno_url": "https://suno.com/song/c9a64e0a-6ec7-437f-94f6-b70fa1d92a8d",
+      "duration": "3:31",
+      "duration_sec": 211,
+      "released": "2026-11-22",
+      "album": "軌跡"
+    },
+    {
+      "title": "真冬のハイウェイ",
+      "artist": "AKUMU",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/mJmkip9TS7rBeWiJ",
+      "duration": "3:19",
+      "duration_sec": 199,
+      "released": "2026-11-22",
+      "album": "軌跡"
+    },
+    {
+      "title": "夜を越えて",
+      "artist": "AKUMU",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/lzxKODPxlOXeop65",
+      "duration": "4:20",
+      "duration_sec": 260,
+      "released": "2026-11-22",
+      "album": "軌跡"
+    },
+    {
+      "title": "スクリーンの向こうで",
+      "artist": "AKUMU STUDIO",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/Ohswa0ZcvcsL69zK",
+      "duration": "4:10",
+      "duration_sec": 250,
+      "released": "2026-11-22",
+      "album": "軌跡"
+    },
+    {
+      "title": "潮風ブルース",
+      "artist": "ユミ",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/FKrKKv0Ygrk28IgC",
+      "duration": "3:43",
+      "duration_sec": 223,
+      "released": "2026-11-22",
+      "album": "軌跡"
+    },
+    {
+      "title": "銀のコンパス",
+      "artist": "レイ",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/mczc8iqeQsGUUjx5",
+      "duration": "2:53",
+      "duration_sec": 173,
+      "released": "2026-11-22",
+      "album": "軌跡"
+    },
+    {
+      "title": "雨上がりのひだまり",
+      "artist": "AKUMU STUDIO",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/MV1G8tWnMoBSvyV7",
+      "duration": "3:10",
+      "duration_sec": 190,
+      "released": "2026-11-22",
+      "album": "軌跡"
+    },
+    {
+      "title": "永遠の途中",
+      "artist": "AKUMU",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/AG809NRPqN8Bjoia",
+      "duration": "4:10",
+      "duration_sec": 250,
+      "released": "2026-11-22",
+      "album": "軌跡"
+    },
+    {
+      "title": "Akumu Eye",
+      "artist": "AKUMU",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/8ibOktMzvS0y67Pv",
+      "duration": "3:10",
+      "duration_sec": 190,
+      "released": "2026-11-05",
+      "album": null
+    },
+    {
+      "title": "Halfway to Forever",
+      "artist": "AKUMU",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/u6LL4sk50slv1zw4",
+      "duration": "3:40",
+      "duration_sec": 220,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "Beyond the Night",
+      "artist": "AKUMU",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/jrkfMSHsipMDLugc",
+      "duration": "4:14",
+      "duration_sec": 254,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "Beyond the Screen",
+      "artist": "AKUMU STUDIO",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/W1WUPg5MoLusnFaN",
+      "duration": "4:12",
+      "duration_sec": 252,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "한겨울의 하이웨이",
+      "artist": "AKUMU",
+      "language": "KR",
+      "suno_url": "https://suno.com/s/FiZ06jcD9dLrB45B",
+      "duration": "3:10",
+      "duration_sec": 190,
+      "released": "2026-11-20",
+      "album": null
+    },
+    {
+      "title": "두근주의보",
+      "artist": "ミア／エマ／レイ／ユミ／はるか",
+      "language": "KR",
+      "suno_url": "https://suno.com/s/sQ82kae3gyEn3cqx",
+      "duration": "2:31",
+      "duration_sec": 151,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "내가 바로 밤",
+      "artist": "YORU",
+      "language": "KR",
+      "suno_url": "https://suno.com/s/kq98CtyJzzUlOmHv",
+      "duration": "2:43",
+      "duration_sec": 163,
+      "released": "2026-11-20",
+      "album": null
+    },
+    {
+      "title": "달콤한 악몽",
+      "artist": "ミア／エマ／レイ／ユミ／はるか",
+      "language": "KR",
+      "suno_url": "https://suno.com/s/Fl4KKsrR9EFvvbUn",
+      "duration": "2:55",
+      "duration_sec": 175,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "악몽의 왕",
+      "artist": "AKUMU",
+      "language": "KR",
+      "suno_url": "https://suno.com/s/f47lKMRizu0TU0mZ",
+      "duration": "2:15",
+      "duration_sec": 135,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "Nightmare RAP",
+      "artist": "AKUMU／YORU",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/VOPp7SiAWpOxFPHH",
+      "duration": "2:31",
+      "duration_sec": 151,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "Wisteria Letter",
+      "artist": "エマ",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/IPZqs06GFqtLfkc2",
+      "duration": "2:54",
+      "duration_sec": 174,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "Smile Signal",
+      "artist": "ミア",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/hVPNBXHhY6RX53XA",
+      "duration": "1:36",
+      "duration_sec": 96,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "Seaside Breeze Blues",
+      "artist": "ユミ",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/LUx2RKWWSlBE5sVW",
+      "duration": "3:30",
+      "duration_sec": 210,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "A Navy Light",
+      "artist": "はるか",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/tXy5Mw7VU3eSsVKU",
+      "duration": "3:40",
+      "duration_sec": 220,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "Hidamari after the rain",
+      "artist": "AKUMU STUDIO",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/SglytIOMOCCVXxiz",
+      "duration": "3:04",
+      "duration_sec": 184,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "全部上手くいく",
+      "artist": "AKUMU",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/JIArRhRKN4OPKwQX",
+      "duration": "2:55",
+      "duration_sec": 175,
+      "released": "2026-11-24",
+      "album": null
+    },
+    {
+      "title": "전부 잘될 거야",
+      "artist": "AKUMU",
+      "language": "KR",
+      "suno_url": "https://suno.com/s/KJTat5MFm6tSxIOG",
+      "duration": "2:44",
+      "duration_sec": 164,
+      "released": "2026-11-24",
+      "album": null
+    },
+    {
+      "title": "呼ぶならAKUMU！",
+      "artist": "AKUMU STUDIO",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/vZZxxWiebgamz6sF",
+      "duration": "2:35",
+      "duration_sec": 155,
+      "released": "2026-11-25",
+      "album": null
+    },
+    {
+      "title": "부를 거면 AKUMU!",
+      "artist": "AKUMU STUDIO",
+      "language": "KR",
+      "suno_url": "https://suno.com/s/qIXvJK7k743CyljK",
+      "duration": "2:18",
+      "duration_sec": 138,
+      "released": "2026-11-26",
+      "album": null
+    },
+    {
+      "title": "銀の宇宙刑事",
+      "artist": "AKUMU STUDIO",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/6WyjPjIUpWEGyouH",
+      "duration": "3:43",
+      "duration_sec": 223,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "心はまだ、たまご",
+      "artist": "AKUMU STUDIO",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/E7RwT2cepfTQW6Us",
+      "duration": "4:08",
+      "duration_sec": 248,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "太陽の王子",
+      "artist": "AKUMU STUDIO",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/WhsudkaiVVdCJPuN",
+      "duration": "3:57",
+      "duration_sec": 237,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "ボルドーの沈黙",
+      "artist": "沙織",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/XviVq1SrSk8CvmWF",
+      "duration": "3:35",
+      "duration_sec": 215,
+      "released": "2026-12-01",
+      "album": null
+    },
+    {
+      "title": "Bordeaux Silence",
+      "artist": "沙織",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/uwhpeO47VtSXMrFC",
+      "duration": "3:27",
+      "duration_sec": 207,
+      "released": "2026-12-01",
+      "album": null
+    },
+    {
+      "title": "Until Dawn",
+      "artist": "はるか",
+      "language": "EN",
+      "suno_url": "https://suno.com/s/pdiTVe71IueZyixq",
+      "duration": "3:44",
+      "duration_sec": 224,
+      "released": null,
+      "album": null
+    },
+    {
+      "title": "AKUMU 劇団",
+      "artist": "AKUMU CHANNEL劇団",
+      "language": "JP",
+      "suno_url": "https://suno.com/s/u5OhNCjLNQV98Dub",
+      "duration": "2:59",
+      "duration_sec": 179,
+      "released": null,
+      "album": null
+    }
+  ]
+}
